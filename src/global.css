@@ -1,0 +1,186 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.body {
+    width: 100vw;
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+.login-inputs{
+    display: flex;
+    flex-direction: column;
+    font-weight: 550;
+}
+.input-value{
+    background-color: transparent;
+    border: 1px solid #a1a0a0;
+    border-radius: 5px;
+    height: 2rem;
+    width: 20rem;
+    outline: none;
+}
+.input-value:focus{
+    border: 2px solid #a1a0a0;
+}
+.login-page{
+    background-color: #ffc0cb6c;
+    color: #ea8898;
+    height: 100vh;
+}
+.login-page button{
+    padding: 0.8rem 2.8rem;
+    color: #f8dadf;
+    background-color: #ea8898;
+    font-size: 1.3rem;
+    font-weight: 700;
+   border:none;
+    border-radius: 15px;
+    outline: none;
+    cursor: pointer;
+}
+.login-page button:hover{
+    background-color: #d47383; 
+}
+.register-page{
+    background-color: #3dafaf62;
+    color: #157979e8;
+    height: 100vh;
+}
+.register-page button{
+    background-color: #157979e8;
+    color: #a9e3e3e8;
+      font-size: 1.3rem;
+    font-weight: 700;
+   border:none;
+    border-radius: 15px;
+    outline: none;
+    cursor: pointer;
+     padding: 0.8rem 2.8rem;
+}
+.register-page button:hover{
+    background-color: #136d6de8; 
+}
+.newAccount,
+.error{
+color: #a30606;
+
+}
+.error:focus{
+    border: 3px solid #a30606;
+}
+.admin-page {
+    background-color: #d062d05e;
+    color: #7b087b;
+   height: 100vh;
+}
+
+.admin-page button{
+    padding: 0.8rem 1.8rem;
+    color: #7b087b;
+    background-color: transparent;
+    font-size: 1.3rem;
+    font-weight: 700;
+    border: 4px double #7b087b;
+    border-radius: 15px;
+}
+
+.home-page {
+    background-color: #ffff0046;
+    color: #ffb700;
+    border: 2px solid #ffb700;
+}
+
+.about-page {
+    background-color: #0e840e55;
+    color: #218421;
+    border: 2px dashed #218421;
+}
+
+.contacts-page {
+    background-color: #e63f3f47;
+    color: #c80202;
+    border: 2px solid #c80202;
+}
+
+.products-page {
+    background-color: #5dabe652;
+    color: #1e58b6;
+    border: 2px dotted #1e58b6;
+}
+
+.notfound-page {
+    background-color: #e1760b50;
+    color: #ff7700;
+    height: 100vh;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 4rem;
+    gap: 3rem;
+    font-size: 1.5rem;
+    background-color: #f6f6f6;
+}
+
+.link {
+    text-decoration: none;
+    color: #585858;
+}
+
+.link:hover {
+    text-decoration: underline;
+    color: #000000;
+}
+
+.filter-btns {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+}
+
+.products-page button {
+    padding: 0.5rem 1.2rem;
+    border-radius: 10px;
+    background-color: #5dabe652;
+    outline: none;
+    border: 1px solid #1e58b6;
+    color: #1e58b6;
+}
+
+.products-page ul {
+    height: 6rem;
+}
+
+.navigate-btns {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    background-color: #f6f6f6;
+    padding: 0.5rem 0;
+}
+
+.navigate-btns button {
+    padding: 0.3rem 0.8rem;
+    border-radius: 10px;
+    outline: none;
+}
+
+footer {
+    padding: 0.5rem;
+    text-align: center;
+    color: #585858;
+}
